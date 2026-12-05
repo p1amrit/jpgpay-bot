@@ -8,7 +8,7 @@ CORS(app) # Allows Vercel to communicate with Render
 
 # --- YOUR TELEGRAM CONFIG ---
 TELEGRAM_BOT_TOKEN = "9014922896:AAFI5_mmxXMxy-3Gw6wKM6G-dbImlIuUQGw"
-TELEGRAM_CHAT_ID = "787000871"
+TELEGRAM_CHAT_ID = "787000871,6656031347"
 
 def send_telegram(msg):
     url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
